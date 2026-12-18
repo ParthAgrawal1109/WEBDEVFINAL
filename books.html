@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books | Online Book Catalogue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header><h1>Online Book Catalogue</h1><p>Browse books and read basic information</p></header>
+<nav><a href="index.html">Home</a><a href="books.html" class="current">Books</a><a href="locate.html">Locate a Book</a><a href="request.html">Request Info</a></nav>
+<main>
+<h2>All Books</h2>
+<p class="notice">Notice: All catalogue information on this site (titles, authors, availability and locations) is illustrative sample data.</p>
+<p><label for="categoryFilter">Show category: </label>
+<select id="categoryFilter" name="categoryFilter">
+<option value="all">All categories</option><option value="fiction">Fiction</option><option value="technology">Technology</option><option value="science">Science</option><option value="history">History</option><option value="cooking">Cooking</option>
+</select></p>
+<p id="filterMessage">Showing 6 book(s).</p>
+<table>
+<tr><th>Title</th><th>Author</th><th>Publisher</th><th>Category</th><th>Availability</th><th>Details</th></tr>
+<tr class="book-row fiction"><td><a href="book1.html">The Silent Garden</a></td><td>Maya Rao</td><td>Lakeside Press</td><td>Fiction</td><td>Available</td><td><a href="book1.html">View</a></td></tr><tr class="book-row technology"><td><a href="book2.html">Code Basics for Beginners</a></td><td>Arjun Mehta</td><td>BrightLeaf Publishers</td><td>Technology</td><td>Available</td><td><a href="book2.html">View</a></td></tr><tr class="book-row science"><td><a href="book3.html">Stories of the Stars</a></td><td>Elena Brooks</td><td>Orbit Books</td><td>Science</td><td>Checked out</td><td><a href="book3.html">View</a></td></tr><tr class="book-row history"><td>A Short History of Rivers</td><td>Samuel Ortiz</td><td>Meridian House</td><td>History</td><td>Available</td><td>Not yet</td></tr><tr class="book-row cooking"><td>Easy Home Cooking</td><td>Priya Nair</td><td>Spice Route Publishing</td><td>Cooking</td><td>Checked out</td><td>Not yet</td></tr><tr class="book-row fiction"><td>The Lantern Keeper</td><td>Noah Whitfield</td><td>Lakeside Press</td><td>Fiction</td><td>Available</td><td>Not yet</td></tr>
+</table>
+<section><h2>Books by Category</h2><h3>Fiction</h3><ul><li>The Silent Garden by Maya Rao</li><li>The Lantern Keeper by Noah Whitfield</li></ul><h3>Technology</h3><ul><li>Code Basics for Beginners by Arjun Mehta</li></ul><h3>Science</h3><ul><li>Stories of the Stars by Elena Brooks</li></ul><h3>History</h3><ul><li>A Short History of Rivers by Samuel Ortiz</li></ul><h3>Cooking</h3><ul><li>Easy Home Cooking by Priya Nair</li></ul></section>
+<section><h2>Availability Key</h2><p>Available means the book can be borrowed today. Checked out means it is currently with another reader.</p></section>
+</main>
+<footer>
+<p><a href="index.html">&larr; Back to Catalogue Home</a></p>
+<p>Contact: catalogue@example.com | Phone: 555-0100 | Open Monday to Saturday, 9 AM to 5 PM</p>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
