@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Info | Online Book Catalogue</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header><h1>Online Book Catalogue</h1><p>Browse books and read basic information</p></header>
+<nav><a href="index.html">Home</a><a href="books.html">Books</a><a href="locate.html">Locate a Book</a><a href="request.html" class="current">Request Info</a></nav>
+<main>
+<h2>Request Information About a Book</h2>
+<p class="notice">Notice: All catalogue information on this site (titles, authors, availability and locations) is illustrative sample data.</p>
+<p>Fields marked required must be filled in.</p>
+<form id="requestForm" novalidate>
+<p><label for="name">Your name (required)</label><br><input type="text" id="name" name="name" required></p>
+<p><label for="email">Your email (required)</label><br><input type="email" id="email" name="email" required></p>
+<p><label for="book">Book (required)</label><br><select id="book" name="book" required>
+<option value="">-- Choose a book --</option><option value="The Silent Garden">The Silent Garden</option><option value="Code Basics for Beginners">Code Basics for Beginners</option><option value="Stories of the Stars">Stories of the Stars</option><option value="A Short History of Rivers">A Short History of Rivers</option><option value="Easy Home Cooking">Easy Home Cooking</option><option value="The Lantern Keeper">The Lantern Keeper</option></select></p>
+<p><label for="message">Your question (required)</label><br><textarea id="message" name="message" rows="5" cols="40" required></textarea></p>
+<p><input type="submit" value="Send Request"> <input type="reset" value="Clear"></p>
+</form>
+<p id="formMessage"></p>
+</main>
+<footer>
+<p><a href="index.html">&larr; Back to Catalogue Home</a></p>
+<p>Contact: catalogue@example.com | Phone: 555-0100 | Open Monday to Saturday, 9 AM to 5 PM</p>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
